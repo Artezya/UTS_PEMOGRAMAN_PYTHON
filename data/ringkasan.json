@@ -1,0 +1,33 @@
+{
+  "total": 5,
+  "hadir": 3,
+  "persentase_hadir": 60.0,
+  "tanggal_diproses": "2025-10-21T16:03:27.425371",
+  "data": [
+    {
+      "nim": "230103143",
+      "nama": "Hanif",
+      "hadir_uts": "1"
+    },
+    {
+      "nim": "23010342",
+      "nama": "putra",
+      "hadir_uts": "1"
+    },
+    {
+      "nim": "2301045432",
+      "nama": "yoma",
+      "hadir_uts": "0"
+    },
+    {
+      "nim": "1298753332",
+      "nama": "Dian",
+      "hadir_uts": "1"
+    },
+    {
+      "nim": "342109764",
+      "nama": "yordan",
+      "hadir_uts": "0"
+    }
+  ]
+}
